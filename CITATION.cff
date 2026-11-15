@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Se você usar esta biblioteca, cite-a com os metadados abaixo."
+title: "geotecnia-br: funções de geotecnia e hidrogeologia para o Brasil"
+type: software
+authors:
+  - name: "Estrato Perfis"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/estrato-perfis/geotecnia-br"
+url: "https://estratoperfis.com.br"
+abstract: >-
+  Biblioteca pequena e sem dependências, em Python e em JavaScript, com as mesmas
+  funções e os mesmos vetores de teste: classificação por NSPT, UTM SIRGAS 2000 e
+  latitude/longitude, carga hidráulica e gradiente por três poços, volume anelar e
+  de purga de poço de monitoramento e número mínimo de sondagens. Apoio ao cálculo:
+  não substitui a norma técnica nem o responsável técnico.
+keywords:
+  - geotecnia
+  - sondagem
+  - SPT
+  - hidrogeologia
+  - SIRGAS 2000
+  - UTM
+  - poço de monitoramento
+  - NBR 6484

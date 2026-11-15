@@ -1,0 +1,28 @@
+{
+  "name": "geotecnia-br",
+  "version": "0.1.0",
+  "description": "Funções pequenas e testadas de geotecnia e hidrogeologia para o Brasil: classificação por N_SPT, UTM SIRGAS 2000, carga hidráulica, volumes de poço e número de sondagens.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["geotecnia", "sondagem", "SPT", "hidrogeologia", "SIRGAS 2000", "UTM", "poço de monitoramento", "NBR 6484"],
+  "author": "Estrato Perfis",
+  "license": "MIT",
+  "homepage": "https://estratoperfis.com.br",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/estrato-perfis/geotecnia-br.git"
+  },
+  "bugs": {
+    "url": "https://github.com/estrato-perfis/geotecnia-br/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

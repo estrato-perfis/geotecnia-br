@@ -1,0 +1,115 @@
+{
+  "_nota": "Vetores usados pelos testes de Python e de JavaScript. Os de UTM foram conferidos contra a biblioteca PROJ (QGIS 3.40), com diferença menor que 1e-7 m. Os números de classificação e de sondagens são os limites citados; nada de texto de norma.",
+  "classificacao": [
+    {"tipo": "areia", "n": 0, "classe": "Fofa"},
+    {"tipo": "areia", "n": 4, "classe": "Fofa"},
+    {"tipo": "areia", "n": 5, "classe": "Pouco compacta"},
+    {"tipo": "areia", "n": 8, "classe": "Pouco compacta"},
+    {"tipo": "areia", "n": 9, "classe": "Medianamente compacta"},
+    {"tipo": "areia", "n": 18, "classe": "Medianamente compacta"},
+    {"tipo": "areia", "n": 19, "classe": "Compacta"},
+    {"tipo": "areia", "n": 40, "classe": "Compacta"},
+    {"tipo": "areia", "n": 41, "classe": "Muito compacta"},
+    {"tipo": "silte arenoso", "n": 12, "classe": "Medianamente compacta"},
+    {"tipo": "argila", "n": 2, "classe": "Muito mole"},
+    {"tipo": "argila", "n": 3, "classe": "Mole"},
+    {"tipo": "argila", "n": 5, "classe": "Mole"},
+    {"tipo": "argila", "n": 6, "classe": "Média"},
+    {"tipo": "argila", "n": 10, "classe": "Média"},
+    {"tipo": "argila", "n": 11, "classe": "Rija"},
+    {"tipo": "argila", "n": 19, "classe": "Rija"},
+    {"tipo": "argila", "n": 20, "classe": "Muito rija"},
+    {"tipo": "argila", "n": 30, "classe": "Muito rija"},
+    {"tipo": "argila", "n": 31, "classe": "Dura"},
+    {"tipo": "silte argiloso", "n": 7, "classe": "Média"}
+  ],
+  "classificacao_fracao": [
+    {"tipo": "areia", "n": "30/12"},
+    {"tipo": "argila", "n": "45/10"}
+  ],
+  "classificacao_invalida": [
+    {"tipo": "areia", "n": -1},
+    {"tipo": "rocha", "n": 10},
+    {"tipo": "argila", "n": "abc"}
+  ],
+  "utm": [
+    {"lat": -27.6, "lon": -48.55, "e": 741816.18, "n": 6944710.16, "fuso": 22, "hemisferio": "S", "epsg": 31982},
+    {"lat": -15.7801, "lon": -47.9292, "e": 186142.52, "n": 8253205.33, "fuso": 23, "hemisferio": "S", "epsg": 31983},
+    {"lat": -3.119, "lon": -60.0217, "e": 831071.82, "n": 9654784.86, "fuso": 20, "hemisferio": "S", "epsg": 31980},
+    {"lat": 2.8, "lon": -60.67, "e": 759034.74, "n": 309744.00, "fuso": 20, "hemisferio": "N", "epsg": 31974},
+    {"lat": -9.97, "lon": -67.81, "e": 630439.48, "n": 8897669.87, "fuso": 19, "hemisferio": "S", "epsg": 31979},
+    {"lat": -23.55, "lon": -46.63, "e": 333624.18, "n": 7394647.52, "fuso": 23, "hemisferio": "S", "epsg": 31983}
+  ],
+  "utm_tolerancia_m": 0.006,
+  "utm_ida_e_volta_m": 0.001,
+  "fuso_pela_longitude": [
+    {"lon": -48.55, "fuso": 22},
+    {"lon": -54.001, "fuso": 21},
+    {"lon": -54.0, "fuso": 22},
+    {"lon": -60.0217, "fuso": 20},
+    {"lon": -180, "fuso": 1},
+    {"lon": 180, "fuso": 60}
+  ],
+  "epsg": [
+    {"fuso": 18, "hemisferio": "S", "epsg": 31978},
+    {"fuso": 25, "hemisferio": "S", "epsg": 31985},
+    {"fuso": 18, "hemisferio": "N", "epsg": 31972},
+    {"fuso": 22, "hemisferio": "N", "epsg": 31976}
+  ],
+  "epsg_inexistente": [
+    {"fuso": 17, "hemisferio": "S"},
+    {"fuso": 26, "hemisferio": "S"},
+    {"fuso": 23, "hemisferio": "N"}
+  ],
+  "carga": [
+    {"cota_boca": 100.0, "profundidade_na": 2.5, "carga": 97.5},
+    {"cota_boca": 812.34, "profundidade_na": 10.0, "carga": 802.34}
+  ],
+  "gradiente_tres_pocos": [
+    {"pocos": [[0, 0, 100], [100, 0, 99], [0, 100, 100]], "gradiente": 0.01, "azimute": 90, "cardeal": "Leste"},
+    {"pocos": [[0, 0, 100], [100, 0, 100], [0, 100, 99]], "gradiente": 0.01, "azimute": 0, "cardeal": "Norte"},
+    {"pocos": [[0, 0, 99], [100, 0, 99], [0, 100, 100]], "gradiente": 0.01, "azimute": 180, "cardeal": "Sul"},
+    {"pocos": [[0, 0, 100], [100, 0, 101], [0, 100, 100]], "gradiente": 0.01, "azimute": 270, "cardeal": "Oeste"},
+    {"pocos": [[700000, 7000000, 50], [700100, 7000000, 49.5], [700000, 7000100, 49.5]], "gradiente": 0.0070710678, "azimute": 45, "cardeal": "Nordeste"}
+  ],
+  "gradiente_alinhados": [
+    [[0, 0, 100], [50, 0, 99], [100, 0, 98]],
+    [[0, 0, 100], [0, 0, 99], [100, 100, 98]]
+  ],
+  "gradiente_plano_horizontal": [[0, 0, 10], [100, 0, 10], [0, 100, 10]],
+  "anelar": [
+    {"furo_mm": 152.4, "tubo_externo_mm": 60, "comprimento_m": 5, "perda_pct": 15, "litros": 77.0701793, "litros_com_perda": 88.6307062},
+    {"furo_mm": 203.2, "tubo_externo_mm": 114, "comprimento_m": 1, "perda_pct": 0, "litros": 22.2222441, "litros_com_perda": 22.2222441}
+  ],
+  "purga": [
+    {"entrada": {"diametro_interno_mm": 50, "profundidade_fundo_m": 12, "profundidade_na_m": 3.5}, "coluna_m": 8.5, "litros_por_volume": 16.6897110, "litros_total": 50.0691329, "minutos": null},
+    {"entrada": {"diametro_interno_mm": 50, "profundidade_fundo_m": 12, "profundidade_na_m": 3.5, "volumes": 3, "vazao_lpm": 2, "pre_filtro": {"furo_mm": 152.4, "tubo_externo_mm": 60, "saturado_m": 8, "porosidade_pct": 30}}, "coluna_m": 8.5, "litros_por_volume": 53.6833970, "litros_total": 161.0501911, "minutos": 80.5250956}
+  ],
+  "purga_invalida": [
+    {"diametro_interno_mm": 50, "profundidade_fundo_m": 12, "profundidade_na_m": 12},
+    {"diametro_interno_mm": 5, "profundidade_fundo_m": 12, "profundidade_na_m": 3},
+    {"diametro_interno_mm": 50, "profundidade_fundo_m": 12, "profundidade_na_m": 3, "volumes": 0}
+  ],
+  "sondagens": [
+    {"area_m2": 50, "minimo": 2, "tipo": "norma"},
+    {"area_m2": 200, "minimo": 2, "tipo": "norma"},
+    {"area_m2": 201, "minimo": 3, "tipo": "norma"},
+    {"area_m2": 400, "minimo": 3, "tipo": "norma"},
+    {"area_m2": 401, "minimo": 3, "tipo": "norma"},
+    {"area_m2": 1000, "minimo": 5, "tipo": "norma"},
+    {"area_m2": 1200, "minimo": 6, "tipo": "norma"},
+    {"area_m2": 1201, "minimo": 7, "tipo": "norma"},
+    {"area_m2": 1600, "minimo": 7, "tipo": "norma"},
+    {"area_m2": 1601, "minimo": 8, "tipo": "norma"},
+    {"area_m2": 2400, "minimo": 9, "tipo": "norma"},
+    {"area_m2": 2401, "minimo": 9, "tipo": "projetista"},
+    {"area_m2": 5000, "minimo": 9, "tipo": "projetista"}
+  ],
+  "sondagens_terreno": [
+    {"area_m2": 5000, "estimativa": 3},
+    {"area_m2": 30000, "estimativa": 3},
+    {"area_m2": 30001, "estimativa": 4},
+    {"area_m2": 100000, "estimativa": 10}
+  ],
+  "sondagens_invalida": [0, -5]
+}
