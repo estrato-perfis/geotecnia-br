@@ -22,14 +22,16 @@ O que o número de volumes de purga e o número de furos significam em cada obra
 
 ## Instalação
 
-Os pacotes ainda não foram publicados. Após a publicação:
+Os pacotes estão publicados no [PyPI](https://pypi.org/project/geotecnia-br/) e no [npm](https://www.npmjs.com/package/geotecnia-br):
 
 ```bash
 pip install geotecnia-br
 npm install geotecnia-br
 ```
 
-Enquanto isso, use as pastas `python/` e `js/` deste repositório.
+O código-fonte de cada versão está nas pastas `python/` e `js/` deste repositório.
+
+Para citar: [DOI 10.5281/zenodo.24248198](https://doi.org/10.5281/zenodo.24248198).
 
 ## Exemplos (Python)
 
